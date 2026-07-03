@@ -51,6 +51,24 @@ function SocialProofPopup() {
 function VideoEmbed({ youtubeId, title }: { youtubeId: string; title: string }) {
   const [playing, setPlaying] = useState(false)
 
+  // No video configured yet — show a "coming soon" poster instead of a broken/placeholder embed.
+  if (!youtubeId) {
+    return (
+      <div className="relative w-full aspect-video bg-black rounded-lg overflow-hidden border border-[#C9A84C]/20">
+        <div className="absolute inset-0 w-full h-full flex flex-col items-center justify-center gap-4 bg-gradient-to-br from-[#0A0A0C] to-[#060608]">
+          <div className="w-16 h-16 sm:w-20 sm:h-20 border-2 border-[#C9A84C]/30 rounded-full flex items-center justify-center">
+            <svg className="w-6 h-6 sm:w-8 sm:h-8 text-[#C9A84C]/40 ml-1" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M8 5v14l11-7z" />
+            </svg>
+          </div>
+          <span className="text-[#F5F0E8]/40 text-xs uppercase tracking-[0.2em] font-mono">
+            Video Coming Soon
+          </span>
+        </div>
+      </div>
+    )
+  }
+
   return (
     <div className="relative w-full aspect-video bg-black rounded-lg overflow-hidden border border-[#C9A84C]/20">
       {playing ? (

@@ -3,7 +3,7 @@
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import Link from 'next/link'
-import { CHARACTERS, Character } from '@/lib/academy'
+import { CHARACTERS, Character, LESSON_SLUGS } from '@/lib/academy'
 
 const COACH_ORDER = [
   'trading-chef',
@@ -281,8 +281,9 @@ export default function MarketMarinaCharacters() {
                   {activeChar.role === 'coach' ? 'Teaches' : 'Represents'}
                 </div>
                 <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-                  {activeChar.teaches.map((t) => (
-                    <Link key={t} href={`/academy/${t}`} style={{ textDecoration: 'none' }}>
+                  {activeChar.teaches.map((t) => {
+                    const isLesson = (LESSON_SLUGS as readonly string[]).includes(t)
+                    const chip = (
                       <div style={{
                         background: `${activeChar.color}12`,
                         border: `1px solid ${activeChar.color}30`,
@@ -294,10 +295,18 @@ export default function MarketMarinaCharacters() {
                         color: activeChar.color,
                         transition: 'all 0.2s',
                       }}>
-                        {t} →
+                        {t}{isLesson ? ' →' : ''}
                       </div>
-                    </Link>
-                  ))}
+                    )
+                    // Only link concepts that map to a real Academy lesson — everything else is a plain tag.
+                    return isLesson ? (
+                      <Link key={t} href={`/academy/${t}`} style={{ textDecoration: 'none' }}>
+                        {chip}
+                      </Link>
+                    ) : (
+                      <span key={t}>{chip}</span>
+                    )
+                  })}
                 </div>
               </div>
             </motion.div>

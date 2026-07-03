@@ -10,7 +10,7 @@
  */
 
 export const heroVideo = {
-  youtubeId: 'dQw4w9WgXcQ', // REPLACE with real intro video
+  youtubeId: '', // REPLACE with real intro video
   title: 'Welcome to Scott-King Coast',
   description: 'One ecosystem. Five businesses. Nine districts. Built by Maurice Scott.',
 }
@@ -21,7 +21,7 @@ export const districtVideos = [
     district: 'Market Marina',
     title: 'Trading Chef Universe',
     description: 'XAUUSD education through kitchen metaphors. The Recipe. The Setup. The Profit Plate.',
-    youtubeId: 'dQw4w9WgXcQ', // REPLACE with TCU intro video
+    youtubeId: '', // REPLACE with TCU intro video
     cta: 'Learn the Recipe',
     href: '/market-marina',
     emoji: '📊',
@@ -31,7 +31,7 @@ export const districtVideos = [
     district: 'Route Harbor',
     title: 'Courier Income Lab',
     description: 'Medical courier operations in Florida. Real routes. Real income. Real logistics.',
-    youtubeId: 'dQw4w9WgXcQ', // REPLACE with courier video
+    youtubeId: '', // REPLACE with courier video
     cta: 'See the Routes',
     href: '/route-harbor',
     emoji: '🚗',
@@ -41,7 +41,7 @@ export const districtVideos = [
     district: 'Flavor District',
     title: 'Breaded Or Not?!',
     description: 'Wings, catering, ghost kitchen ops. Feeding the World, One Wing at a Time.',
-    youtubeId: 'dQw4w9WgXcQ', // REPLACE with food video
+    youtubeId: '', // REPLACE with food video
     cta: 'Taste the Menu',
     href: '/flavor-district',
     emoji: '🍗',
@@ -51,7 +51,7 @@ export const districtVideos = [
     district: 'Creator Pier',
     title: 'Content Engine',
     description: 'YouTube, Rumble, ebooks, funnels, email sequences. Content that converts.',
-    youtubeId: 'dQw4w9WgXcQ', // REPLACE with content video
+    youtubeId: '', // REPLACE with content video
     cta: 'Watch the Process',
     href: '/creator-pier',
     emoji: '🎬',
@@ -61,7 +61,7 @@ export const districtVideos = [
     district: 'Blueprint Bay',
     title: 'AI Tools & Automation',
     description: 'Multi-agent systems, relay architecture, canon anchors. AI that actually works.',
-    youtubeId: 'dQw4w9WgXcQ', // REPLACE with AI tools video
+    youtubeId: '', // REPLACE with AI tools video
     cta: 'See the System',
     href: '/blueprint-bay',
     emoji: '🤖',
@@ -71,7 +71,7 @@ export const districtVideos = [
     district: 'Legacy Point',
     title: 'Ownership & Wealth',
     description: 'LLCs, IP protection, trust structures. Build something that lasts.',
-    youtubeId: 'dQw4w9WgXcQ', // REPLACE with legacy video
+    youtubeId: '', // REPLACE with legacy video
     cta: 'Build Legacy',
     href: '/legacy-point',
     emoji: '👑',
@@ -81,7 +81,7 @@ export const districtVideos = [
     district: 'Fantasy Island',
     title: 'Fantasy Updates',
     description: 'Fantasy football picks, season updates, and community plays.',
-    youtubeId: 'dQw4w9WgXcQ', // REPLACE with fantasy video
+    youtubeId: '', // REPLACE with fantasy video
     cta: 'Check the Picks',
     href: '/fantasy-island',
     emoji: '🏈',
