@@ -56,8 +56,9 @@
 ## Canon (Do Not Invent)
 - Main brand: MysterMyself
 - World: Scott-King Coast
-- Districts: Route Harbor, Market Marina, Flavor District, Blueprint Bay, Creator Pier, Legacy Point, Fantasy Island, Library Vault
-- Characters: Trading Chef, Candle Kid, Wickie, Louie Liquidity, Chef Goldie, Grandma Market, Nana Value, Melissa Mayhem, Melody Mayhem
+- Districts (NINE, locked 2026-06-27): Founder Island, Market Marina, Route Harbor, Blueprint Bay, Creator Pier, Flavor District, Legacy Point, Fantasy Island, Library Vault
+- Characters (TEN, locked 2026-06-27): Trading Chef, Candle Kid, Wickie, Louie Liquidity, Chef Goldie, Grandma Market, Nana Value, Melissa Mayhem, Melody Mayhem, Rico Rhythm
+- NOTE: Fantasy Island + Library Vault are ACTIVE canon. Any doc calling them "BANNED" predates the 2026-06-27 canon lock and is stale.
 
 ## Automation Commands
 - `npm run ops:audit-all` — Run all audits and generate CEO report
