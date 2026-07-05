@@ -1,4 +1,7 @@
 # CEO Brand Bible — MysterMyself Ecosystem
+*Synced copy of `skills/user/ceo-start/SKILL.md` (Cowork "COWORK ECOSYSTEM" folder) — that file
+is canonical. Kiro's sandbox can't reach that folder, so this copy has to stay current by hand.
+Last synced: 2026-07-05.*
 
 ## Entity Structure
 
@@ -22,7 +25,7 @@
 - **Colors:** Black / Gold / Red / Green / Fire Orange
 - **Trading Chef Avatar:** Black male, chef hat, apron, gold chain, glasses, confident, urban cartoon style
 - **Food Brand Slogan:** "Feeding the World, One Wing at a Time."
-- **Payment CTAs:** Cash App, PayPal, Zelle, Stan Store
+- **Payment CTAs (corrected 2026-07-05):** Stripe (TCU digital), Square (Breaded in-person), PayPal (supplemental, reconnect pending). Cash App/Zelle/Stan Store were the old list — superseded unless Maurice revives them for a specific offer.
 - **Default Funnel:** Free hook → email/Telegram capture → $27-47 ebook → high-ticket system
 - **Brand Voice:** Short sentences. 5th grade reading level. No corporate words. No em dashes. Sounds like a real person.
 - **Brand Truth:** "I had the vision for years. I just had to start."
@@ -54,9 +57,9 @@ Trading Chef | Candle Kid | Wickie | Louie Liquidity | Chef Goldie | Grandma Mar
 
 **TCMOS Expansion:** Mr. Stocks (equities) | Dave Dollar (forex) | Crypto Carl (crypto)
 
-## Locked Districts
+## Locked Districts (9 — corrected 2026-07-05, was stale at 6 with Blueprint Bay mismapped)
 
-Route Harbor (courier) | Market Marina (trading) | Flavor District (food) | Blueprint Bay (legal) | Creator Pier (content) | Legacy Point (IP/legacy)
+Founder Island (hub) | Market Marina (trading) | Route Harbor (courier) | Blueprint Bay (AI/automation infra, not legal) | Creator Pier (content) | Flavor District (food) | Legacy Point (holdings/legal/IP — F3 lives here now, not Blueprint Bay) | Fantasy Island (fantasy sports, not yet an active frame) | Library Vault (free resources, not yet an active frame)
 
 ## Live Builds
 

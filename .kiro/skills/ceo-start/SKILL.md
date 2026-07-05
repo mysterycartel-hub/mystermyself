@@ -190,14 +190,18 @@ When CEO says GO on a PR:
 - Auth tokens
 
 ### Never Add to Public UI
-- Fantasy Island
-- Library Vault
+*(2026-07-05: the Fantasy Island / Library Vault ban below was reversed 2026-06-27 — this file
+just hadn't been updated. Both are confirmed active districts. Nothing is banned here anymore.)*
 
 ### Locked Characters (10)
 Trading Chef | Candle Kid | Wickie | Louie Liquidity | Chef Goldie | Grandma Market | Nana Value | Melissa Mayhem | Melody Mayhem | Rico Rhythm
 
-### Locked Districts (6)
-Route Harbor | Market Marina | Flavor District | Blueprint Bay | Creator Pier | Legacy Point
+### Locked Districts (9) — corrected 2026-07-05, was stale at 6
+Founder Island | Market Marina | Route Harbor | Blueprint Bay (AI/automation infra) | Creator Pier | Flavor District | Legacy Point | Fantasy Island | Library Vault
+
+Canonical source: `skills/user/ceo-start/SKILL.md` in the Cowork "COWORK ECOSYSTEM" folder.
+This file is a synced copy for Kiro's sandbox (which can't reach that folder) — if the two ever
+disagree, the Cowork copy wins; re-sync this file, don't trust this one over that one.
 
 ### Priority Rule
 Do not move to new features until the current P1 project is live and capturing real users.
@@ -245,7 +249,8 @@ Never say "build failed" without also saying what failed and how it was fixed.
 | 1.0 | 2026-06 | Initial CEO-START skill |
 | 2.0 | 2026-06 | Added relay system, automation commands |
 | 2.1 | 2026-06 | Added canon corrections, Rico Rhythm |
-| **3.0** | **2026-06-26** | **Routing table rewrite. Removed all Maurice-as-IT-admin tasks. Added relay-merge contract. Platform walls documented honestly with minimum-action format. CEO never does system work.** |
+| 3.0 | 2026-06-26 | Routing table rewrite. Removed all Maurice-as-IT-admin tasks. Added relay-merge contract. Platform walls documented honestly with minimum-action format. CEO never does system work. |
+| **3.1** | **2026-07-05** | **District canon corrected 6→9 (Fantasy Island/Library Vault ban reversed, matches the 2026-06-27 lock this file had missed). Flagged as synced copy of the Cowork ceo-start master.** |
 
 ---
 
