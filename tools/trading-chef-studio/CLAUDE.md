@@ -164,7 +164,7 @@ npm run render:short                 # render Short → out/fvg-recipe-short.mp4
 ## Known Gaps — Fix These First
 
 1. **Chef avatar missing** — `public/chef/` folder is empty. Drop a PNG of the Trading Chef caricature there before rendering.
-2. **No GitHub remote** — repo is local only. Push to `github.com/mysterycartelhub/trading-chef-studio`.
+2. ~~No GitHub remote~~ — resolved: repo has a live remote at `github.com/mysterycartel-hub/trading-chef-studio`.
 3. **node_modules not installed** — run `npm install` inside `trading-chef-remotion-os-v2/` before using Remotion Studio.
 4. **`out/` folder doesn't exist yet** — created automatically on first render.
 
@@ -182,6 +182,6 @@ npm run render:short                 # render Short → out/fvg-recipe-short.mp4
 ## Contact / Brand
 
 **Maurice Scott** | mysterycartel@gmail.com
-**GitHub:** github.com/mysterycartelhub
+**GitHub:** github.com/mysterycartel-hub
 **Brand:** The Trading Chef + Breaded Or Not?!
 **Holding:** Scott-King Holdings LLC / Breaded Enterprise Trust
