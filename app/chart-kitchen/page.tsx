@@ -275,7 +275,7 @@ export default function ChartKitchenPage() {
                     lineHeight: 1.6,
                     letterSpacing: '0.05em',
                   }}>
-                    AI Coach — coming soon. Demo analysis shown below.
+                    AI Coach — demo mode active. Connect API key for live analysis.
                   </div>
                 )}
 

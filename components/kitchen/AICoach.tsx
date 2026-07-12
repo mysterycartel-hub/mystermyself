@@ -258,7 +258,7 @@ export default function AICoach({ symbol, timeframe }: Props) {
               marginBottom: 6,
             }}>
               {error.includes('coming soon') || error.includes('503') || error.includes('safeMode')
-                ? 'AI Coach — Coming Soon'
+                ? 'AI Coach — Demo Mode'
                 : 'Coach Offline'}
             </div>
             <p style={{
@@ -269,7 +269,7 @@ export default function AICoach({ symbol, timeframe }: Props) {
               margin: 0,
             }}>
               {error.includes('coming soon') || error.includes('503') || error.includes('safeMode')
-                ? 'The AI Coach feature is in development and will be activated soon. Stay tuned for live chart analysis powered by TCU methodology.'
+                ? 'The AI Coach is running in demo mode. Connect an AI provider key to enable live chart analysis powered by TCU methodology.'
                 : error}
             </p>
           </div>

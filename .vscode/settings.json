@@ -1,2 +1,22 @@
 {
+    "kiroAgent.trustedCommands": [
+        "New-Item, Copy-Item, Move-Item, npm run build, git add/commit/push).",
+        "git remote -v",
+        "Test-Path \"C:\\Users\\Maurice\\OneDrive\\Desktop\\mystermyself-git\"; if (Test-Path \"C:\\Users\\Maurice\\OneDrive\\Desktop\\mystermyself-git\") { git -C \"C:\\Users\\Maurice\\OneDrive\\Desktop\\mystermyself-git\" remote -v 2>&1 }",
+        "\n$src = \"C:\\Users\\Maurice\\OneDrive\\Desktop\\MysterycartelHub\\TCU Characters - Website Build\"\n$trash = \"C:\\Users\\Maurice\\OneDrive\\Desktop\\MysterycartelHub\\_TRASH\"\n\n$dupes = @(\n  \"ChatGPT Image May 23, 2026, 09_02_10 PM.png\",\n  \"ChatGPT Image May 23, 2026, 11_54_09 PM.png\",\n  \"ChatGPT Image May 23, 2026, 11_10_55 PM.png\",\n  \"Rising entrepreneur with wings and vision (1).png\",\n  \"Rising entrepreneur with wings and vision (2).png\"\n)\n\nforeach ($d in $dupes) {\n  $srcFile = Join-Path $src $d\n  if (Test-Path $srcFile) {\n    Move-Item $srcFile $trash -Force\n    Write-Host \"TRASHED: $d\"\n  } else {\n    Write-Host \"NOT FOUND: $d\"\n  }\n}\n",
+        "Get-ChildItem \"C:\\Users\\Maurice\\OneDrive\\Desktop\\MysterycartelHub\\TCU Characters - Website Build\" -Filter \"*.png\" | Select-Object -ExpandProperty Name | Sort-Object",
+        "\n$src = \"C:\\Users\\Maurice\\OneDrive\\Desktop\\MysterycartelHub\\TCU Characters - Website Build\"\n$unsorted = \"C:\\Users\\Maurice\\Downloads\\mystermyself\\public\\characters\\sheets\\unsorted\"\n\n# Already staged verified files — exclude them\n$alreadyStaged = @(\n  \"ChatGPT Image May 23, 2026, 11_13_50 PM.png\",\n  \"ChatGPT Image May 23, 2026, 11_36_12 PM.png\",\n  \"ChatGPT Image May 23, 2026, 08_56_57 PM.png\",\n  \"ChatGPT Image May 23, 2026, 11_03_19 PM.png\",\n  \"ChatGPT Image May 23, 2026, 09_52_23 PM.png\",\n  \"ChatGPT Image May 23, 2026, 10_57_28 PM.png\",\n  \"ChatGPT Image May 23, 2026, 11_52_14 PM (1).png\",\n  \"ChatGPT Image May 23, 2026, 09_30_28 PM.png\",\n  \"WHITE CHEF ChatGPT Image May 3, 2026, 04_53_27 PM.png\"\n)\n\n$all = Get-ChildItem $src -Filter \"*.png\"\n$copied = 0\nforeach ($f in $all) {\n  if ($alreadyStaged -notcontains $f.Name) {\n    Copy-Item $f.FullName (Join-Path $unsorted $f.Name) -Force\n    $copied++\n  }\n}\nWrite-Host \"Copied $copied files to unsorted/\"\n",
+        "npm run build 2>&1",
+        "git status --short && git branch --show-current",
+        "git status --short; git branch --show-current",
+        "",
+        "git add public/characters/sheets app/characters/page.tsx app/tcu-theater/page.tsx components/kitchen/AICoach.tsx app/chart-kitchen/page.tsx app/auth/page.tsx app/pages/blueprint-bay/page.tsx lib/aiCoach.ts; git status --short",
+        "git add public/characters/sheets/; git status --short | Select-String \"^M|^A\"",
+        "Get-ChildItem \"public\\characters\\sheets\" -Recurse | Measure-Object -Property Length -Sum | Select-Object Count, @{N='SizeMB';E={[math]::Round($_.Sum/1MB,1)}}",
+        "",
+        "Get-Content .gitignore | Select-String \"character|public|sheet|png\" -CaseSensitive:$false",
+        "git status public/characters/sheets/ | Select-Object -First 20",
+        "git checkout main; git pull origin main",
+        "git stash; git checkout main; git pull origin main; git stash pop"
+    ]
 }
