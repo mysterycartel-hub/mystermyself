@@ -282,28 +282,45 @@ export default function TCUTheaterPage() {
                       display: 'flex',
                       flexDirection: 'column',
                       alignItems: 'center',
-                      gap: 16,
+                      gap: 20,
+                      padding: '40px',
+                      textAlign: 'center',
                     }}>
                       <div style={{ fontSize: '3rem' }}>🎬</div>
                       <div style={{
-                        fontFamily: '"Space Mono", monospace',
-                        fontSize: '0.6rem',
-                        letterSpacing: '0.2em',
-                        textTransform: 'uppercase',
-                        color: 'rgba(245,240,232,0.2)',
-                      }}>
-                        Coming Soon
-                      </div>
-                      <div style={{
                         fontFamily: '"Bebas Neue", sans-serif',
-                        fontSize: '1.5rem',
-                        color: 'rgba(245,240,232,0.4)',
+                        fontSize: '1.6rem',
+                        color: 'rgba(245,240,232,0.85)',
                         letterSpacing: '0.06em',
-                        textAlign: 'center',
-                        padding: '0 40px',
                       }}>
                         {active.title}
                       </div>
+                      <div style={{
+                        fontFamily: '"Space Mono", monospace',
+                        fontSize: '0.65rem',
+                        letterSpacing: '0.15em',
+                        textTransform: 'uppercase',
+                        color: '#C9A84C',
+                        background: 'rgba(201,168,76,0.08)',
+                        border: '1px solid rgba(201,168,76,0.2)',
+                        padding: '8px 18px',
+                        borderRadius: 4,
+                      }}>
+                        Episode drops on @mysterycartel
+                      </div>
+                      <a
+                        href="/opportunity-list"
+                        style={{
+                          fontFamily: '"Space Mono", monospace',
+                          fontSize: '0.6rem',
+                          letterSpacing: '0.12em',
+                          textTransform: 'uppercase',
+                          color: '#C9A84C',
+                          textDecoration: 'underline',
+                        }}
+                      >
+                        Subscribe free to get notified
+                      </a>
                     </div>
                   )}
                 </div>

@@ -16,7 +16,7 @@ export default function Page() {
           <p className="mt-6 text-xl text-white/70">
             Reserved for AI automation, agents, workflows, dashboards, and operating systems. This district is intentionally locked until activation.
           </p>
-          <button disabled className="mt-8 rounded-full border border-white/20 px-6 py-3 font-bold text-white/40">Coming Soon</button>
+          <a href="/opportunity-list" className="mt-8 inline-block rounded-full border border-[#C9A84C]/40 px-6 py-3 font-bold text-[#C9A84C] hover:bg-[#C9A84C]/10 transition-colors">Join The Opportunity List</a>
         </section>
       </div>
     </main>

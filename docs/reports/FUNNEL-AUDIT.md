@@ -1,6 +1,6 @@
 # Funnel Audit Report
 
-**Date**: 2026-06-28T00:03:31.831Z
+**Date**: 2026-06-28T17:49:54.458Z
 **Pages Audited**: 16
 **Clean**: 9 | **Flagged**: 7
 

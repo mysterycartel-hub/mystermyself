@@ -79,7 +79,7 @@ export default function AuthPage() {
                 color: 'rgba(245,240,232,0.2)',
                 textTransform: 'uppercase',
               }}>
-                Coming Soon
+                More options
               </span>
               <div style={{ flex: 1, height: 1, background: 'rgba(245,240,232,0.06)' }} />
             </div>
